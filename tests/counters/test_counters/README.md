@@ -10,4 +10,3 @@ To be recorded from the reference netlist (`make report` and `make fault` with `
 To be filled with the remaining undetected faults (`ND`) classes and hand-inspected fault examples once `make fault` output is available.
 
 ## Use of AI tools
-Drafted with AI assistance to structure the assembly routine and README template; every line, register/CSR restoration, and simulation result will be verified directly on the testbench and fault simulator.
